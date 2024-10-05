@@ -38,4 +38,4 @@ function lit<T>(...literals): t<T>
 
 #### Defined in
 
-[lit.ts:7](https://github.com/preludejs/parser/blob/main/src/lit.ts#L7)
+[lit.ts:7](https://github.com/preludejs/parser/blob/master/src/lit.ts#L7)

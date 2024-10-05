@@ -37,4 +37,4 @@ function right<T>(a, b): t<Parsed<T>>
 
 #### Defined in
 
-[right.ts:7](https://github.com/preludejs/parser/blob/main/src/right.ts#L7)
+[right.ts:7](https://github.com/preludejs/parser/blob/master/src/right.ts#L7)

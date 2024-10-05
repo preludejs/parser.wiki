@@ -28,7 +28,7 @@ function array<T>(parser): t<T[]>
 
 #### Defined in
 
-[rfc8259/array.ts:15](https://github.com/preludejs/parser/blob/main/src/rfc8259/array.ts#L15)
+[rfc8259/array.ts:15](https://github.com/preludejs/parser/blob/master/src/rfc8259/array.ts#L15)
 
 ***
 
@@ -50,7 +50,7 @@ function beginArray(reader): t<"[">
 
 #### Defined in
 
-[rfc8259/array.ts:8](https://github.com/preludejs/parser/blob/main/src/rfc8259/array.ts#L8)
+[rfc8259/array.ts:8](https://github.com/preludejs/parser/blob/master/src/rfc8259/array.ts#L8)
 
 ***
 
@@ -72,7 +72,7 @@ function beginObject(reader): t<"{">
 
 #### Defined in
 
-[rfc8259/object.ts:9](https://github.com/preludejs/parser/blob/main/src/rfc8259/object.ts#L9)
+[rfc8259/object.ts:9](https://github.com/preludejs/parser/blob/master/src/rfc8259/object.ts#L9)
 
 ***
 
@@ -94,7 +94,7 @@ function char(reader): t<string>
 
 #### Defined in
 
-[rfc8259/string.ts:27](https://github.com/preludejs/parser/blob/main/src/rfc8259/string.ts#L27)
+[rfc8259/string.ts:27](https://github.com/preludejs/parser/blob/master/src/rfc8259/string.ts#L27)
 
 ***
 
@@ -116,7 +116,7 @@ function decimalPoint(reader): t<".">
 
 #### Defined in
 
-[rfc8259/number.ts:11](https://github.com/preludejs/parser/blob/main/src/rfc8259/number.ts#L11)
+[rfc8259/number.ts:11](https://github.com/preludejs/parser/blob/master/src/rfc8259/number.ts#L11)
 
 ***
 
@@ -138,7 +138,7 @@ function digit(reader): t<string>
 
 #### Defined in
 
-[rfc8259/number.ts:14](https://github.com/preludejs/parser/blob/main/src/rfc8259/number.ts#L14)
+[rfc8259/number.ts:14](https://github.com/preludejs/parser/blob/master/src/rfc8259/number.ts#L14)
 
 ***
 
@@ -160,7 +160,7 @@ function digit19(reader): t<string>
 
 #### Defined in
 
-[rfc8259/number.ts:17](https://github.com/preludejs/parser/blob/main/src/rfc8259/number.ts#L17)
+[rfc8259/number.ts:17](https://github.com/preludejs/parser/blob/master/src/rfc8259/number.ts#L17)
 
 ***
 
@@ -182,7 +182,7 @@ function e(reader): t<string>
 
 #### Defined in
 
-[rfc8259/number.ts:20](https://github.com/preludejs/parser/blob/main/src/rfc8259/number.ts#L20)
+[rfc8259/number.ts:20](https://github.com/preludejs/parser/blob/master/src/rfc8259/number.ts#L20)
 
 ***
 
@@ -204,7 +204,7 @@ function endArray(reader): t<"]">
 
 #### Defined in
 
-[rfc8259/array.ts:11](https://github.com/preludejs/parser/blob/main/src/rfc8259/array.ts#L11)
+[rfc8259/array.ts:11](https://github.com/preludejs/parser/blob/master/src/rfc8259/array.ts#L11)
 
 ***
 
@@ -226,7 +226,7 @@ function endObject(reader): t<"}">
 
 #### Defined in
 
-[rfc8259/object.ts:12](https://github.com/preludejs/parser/blob/main/src/rfc8259/object.ts#L12)
+[rfc8259/object.ts:12](https://github.com/preludejs/parser/blob/master/src/rfc8259/object.ts#L12)
 
 ***
 
@@ -248,7 +248,7 @@ function escape(reader): t<"\">
 
 #### Defined in
 
-[rfc8259/string.ts:15](https://github.com/preludejs/parser/blob/main/src/rfc8259/string.ts#L15)
+[rfc8259/string.ts:15](https://github.com/preludejs/parser/blob/master/src/rfc8259/string.ts#L15)
 
 ***
 
@@ -270,7 +270,7 @@ function escaped(reader): t<string>
 
 #### Defined in
 
-[rfc8259/string.ts:18](https://github.com/preludejs/parser/blob/main/src/rfc8259/string.ts#L18)
+[rfc8259/string.ts:18](https://github.com/preludejs/parser/blob/master/src/rfc8259/string.ts#L18)
 
 ***
 
@@ -292,7 +292,7 @@ function exp(reader): t<string>
 
 #### Defined in
 
-[rfc8259/number.ts:35](https://github.com/preludejs/parser/blob/main/src/rfc8259/number.ts#L35)
+[rfc8259/number.ts:35](https://github.com/preludejs/parser/blob/master/src/rfc8259/number.ts#L35)
 
 ***
 
@@ -314,7 +314,7 @@ function false(reader): t<false>
 
 #### Defined in
 
-[rfc8259/false.ts:3](https://github.com/preludejs/parser/blob/main/src/rfc8259/false.ts#L3)
+[rfc8259/false.ts:3](https://github.com/preludejs/parser/blob/master/src/rfc8259/false.ts#L3)
 
 ***
 
@@ -336,7 +336,7 @@ function frac(reader): t<string>
 
 #### Defined in
 
-[rfc8259/number.ts:38](https://github.com/preludejs/parser/blob/main/src/rfc8259/number.ts#L38)
+[rfc8259/number.ts:38](https://github.com/preludejs/parser/blob/master/src/rfc8259/number.ts#L38)
 
 ***
 
@@ -358,7 +358,7 @@ function hexdigit(reader): t<string>
 
 #### Defined in
 
-[rfc8259/string.ts:12](https://github.com/preludejs/parser/blob/main/src/rfc8259/string.ts#L12)
+[rfc8259/string.ts:12](https://github.com/preludejs/parser/blob/master/src/rfc8259/string.ts#L12)
 
 ***
 
@@ -380,7 +380,7 @@ function int(reader): t<string>
 
 #### Defined in
 
-[rfc8259/number.ts:23](https://github.com/preludejs/parser/blob/main/src/rfc8259/number.ts#L23)
+[rfc8259/number.ts:23](https://github.com/preludejs/parser/blob/master/src/rfc8259/number.ts#L23)
 
 ***
 
@@ -402,7 +402,7 @@ function json(reader): t<unknown>
 
 #### Defined in
 
-[rfc8259/json.ts:25](https://github.com/preludejs/parser/blob/main/src/rfc8259/json.ts#L25)
+[rfc8259/json.ts:25](https://github.com/preludejs/parser/blob/master/src/rfc8259/json.ts#L25)
 
 ***
 
@@ -430,7 +430,7 @@ function member<T>(value): t<[string, undefined | T]>
 
 #### Defined in
 
-[rfc8259/object.ts:19](https://github.com/preludejs/parser/blob/main/src/rfc8259/object.ts#L19)
+[rfc8259/object.ts:19](https://github.com/preludejs/parser/blob/master/src/rfc8259/object.ts#L19)
 
 ***
 
@@ -452,7 +452,7 @@ function minus(reader): t<"-">
 
 #### Defined in
 
-[rfc8259/number.ts:29](https://github.com/preludejs/parser/blob/main/src/rfc8259/number.ts#L29)
+[rfc8259/number.ts:29](https://github.com/preludejs/parser/blob/master/src/rfc8259/number.ts#L29)
 
 ***
 
@@ -474,7 +474,7 @@ function nameSeparator(reader): t<":">
 
 #### Defined in
 
-[rfc8259/object.ts:15](https://github.com/preludejs/parser/blob/main/src/rfc8259/object.ts#L15)
+[rfc8259/object.ts:15](https://github.com/preludejs/parser/blob/master/src/rfc8259/object.ts#L15)
 
 ***
 
@@ -496,7 +496,7 @@ function null(reader): t<null>
 
 #### Defined in
 
-[rfc8259/null.ts:3](https://github.com/preludejs/parser/blob/main/src/rfc8259/null.ts#L3)
+[rfc8259/null.ts:3](https://github.com/preludejs/parser/blob/master/src/rfc8259/null.ts#L3)
 
 ***
 
@@ -518,7 +518,7 @@ function number(reader): t<number>
 
 #### Defined in
 
-[rfc8259/number.ts:41](https://github.com/preludejs/parser/blob/main/src/rfc8259/number.ts#L41)
+[rfc8259/number.ts:41](https://github.com/preludejs/parser/blob/master/src/rfc8259/number.ts#L41)
 
 ***
 
@@ -546,7 +546,7 @@ function object<T>(value): t<Record<string, undefined | T>>
 
 #### Defined in
 
-[rfc8259/object.ts:23](https://github.com/preludejs/parser/blob/main/src/rfc8259/object.ts#L23)
+[rfc8259/object.ts:23](https://github.com/preludejs/parser/blob/master/src/rfc8259/object.ts#L23)
 
 ***
 
@@ -568,7 +568,7 @@ function parse(input): unknown
 
 #### Defined in
 
-[rfc8259/parse.ts:4](https://github.com/preludejs/parser/blob/main/src/rfc8259/parse.ts#L4)
+[rfc8259/parse.ts:4](https://github.com/preludejs/parser/blob/master/src/rfc8259/parse.ts#L4)
 
 ***
 
@@ -590,7 +590,7 @@ function plus(reader): t<"+">
 
 #### Defined in
 
-[rfc8259/number.ts:32](https://github.com/preludejs/parser/blob/main/src/rfc8259/number.ts#L32)
+[rfc8259/number.ts:32](https://github.com/preludejs/parser/blob/master/src/rfc8259/number.ts#L32)
 
 ***
 
@@ -612,7 +612,7 @@ function quotationMark(reader): t<"\"">
 
 #### Defined in
 
-[rfc8259/string.ts:30](https://github.com/preludejs/parser/blob/main/src/rfc8259/string.ts#L30)
+[rfc8259/string.ts:30](https://github.com/preludejs/parser/blob/master/src/rfc8259/string.ts#L30)
 
 ***
 
@@ -634,7 +634,7 @@ function string(reader): t<string>
 
 #### Defined in
 
-[rfc8259/string.ts:33](https://github.com/preludejs/parser/blob/main/src/rfc8259/string.ts#L33)
+[rfc8259/string.ts:33](https://github.com/preludejs/parser/blob/master/src/rfc8259/string.ts#L33)
 
 ***
 
@@ -656,7 +656,7 @@ function true(reader): t<true>
 
 #### Defined in
 
-[rfc8259/true.ts:3](https://github.com/preludejs/parser/blob/main/src/rfc8259/true.ts#L3)
+[rfc8259/true.ts:3](https://github.com/preludejs/parser/blob/master/src/rfc8259/true.ts#L3)
 
 ***
 
@@ -678,7 +678,7 @@ function unescaped(reader): t<string>
 
 #### Defined in
 
-[rfc8259/string.ts:24](https://github.com/preludejs/parser/blob/main/src/rfc8259/string.ts#L24)
+[rfc8259/string.ts:24](https://github.com/preludejs/parser/blob/master/src/rfc8259/string.ts#L24)
 
 ***
 
@@ -700,7 +700,7 @@ function value(reader): t<unknown>
 
 #### Defined in
 
-[rfc8259/json.ts:13](https://github.com/preludejs/parser/blob/main/src/rfc8259/json.ts#L13)
+[rfc8259/json.ts:13](https://github.com/preludejs/parser/blob/master/src/rfc8259/json.ts#L13)
 
 ***
 
@@ -722,4 +722,4 @@ function valueSeparator(reader): t<",">
 
 #### Defined in
 
-[rfc8259/value-separator.ts:3](https://github.com/preludejs/parser/blob/main/src/rfc8259/value-separator.ts#L3)
+[rfc8259/value-separator.ts:3](https://github.com/preludejs/parser/blob/master/src/rfc8259/value-separator.ts#L3)

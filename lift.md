@@ -34,4 +34,4 @@ function lift<T>(liftable): Lifted<T>
 
 #### Defined in
 
-[lift.ts:6](https://github.com/preludejs/parser/blob/main/src/lift.ts#L6)
+[lift.ts:6](https://github.com/preludejs/parser/blob/master/src/lift.ts#L6)

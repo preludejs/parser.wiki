@@ -30,4 +30,4 @@ parser matching beginning of the line.
 
 #### Defined in
 
-[bol.ts:6](https://github.com/preludejs/parser/blob/main/src/bol.ts#L6)
+[bol.ts:6](https://github.com/preludejs/parser/blob/master/src/bol.ts#L6)

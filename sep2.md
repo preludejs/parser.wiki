@@ -41,4 +41,4 @@ parser that parses `parser` separated by `separator` at least once.
 
 #### Defined in
 
-[sep2.ts:9](https://github.com/preludejs/parser/blob/main/src/sep2.ts#L9)
+[sep2.ts:9](https://github.com/preludejs/parser/blob/master/src/sep2.ts#L9)

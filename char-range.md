@@ -36,4 +36,4 @@ charRange('09azAZ') // equivalent to /[0-9a-zA-Z]/ regexp.
 
 #### Defined in
 
-[char-range.ts:10](https://github.com/preludejs/parser/blob/main/src/char-range.ts#L10)
+[char-range.ts:10](https://github.com/preludejs/parser/blob/master/src/char-range.ts#L10)

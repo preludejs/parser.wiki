@@ -36,4 +36,4 @@ Union where first successful match is returned.
 
 #### Defined in
 
-[first.ts:14](https://github.com/preludejs/parser/blob/main/src/first.ts#L14)
+[first.ts:14](https://github.com/preludejs/parser/blob/master/src/first.ts#L14)

@@ -34,4 +34,4 @@ function longestReentrant<T>(...parsers): Parser<Parsed<T[number]>>
 
 #### Defined in
 
-[longest-reentrant.ts:6](https://github.com/preludejs/parser/blob/main/src/longest-reentrant.ts#L6)
+[longest-reentrant.ts:6](https://github.com/preludejs/parser/blob/master/src/longest-reentrant.ts#L6)

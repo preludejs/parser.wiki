@@ -35,4 +35,4 @@ function times<A>(n, parser): Parser<Parsed<A>[]>
 
 #### Defined in
 
-[times.ts:5](https://github.com/preludejs/parser/blob/main/src/times.ts#L5)
+[times.ts:5](https://github.com/preludejs/parser/blob/master/src/times.ts#L5)

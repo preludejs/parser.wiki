@@ -30,4 +30,4 @@ any single character.
 
 #### Defined in
 
-[any.ts:6](https://github.com/preludejs/parser/blob/main/src/any.ts#L6)
+[any.ts:6](https://github.com/preludejs/parser/blob/master/src/any.ts#L6)

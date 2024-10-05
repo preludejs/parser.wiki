@@ -40,4 +40,4 @@ parser matching each provided parsers in sequence.
 
 #### Defined in
 
-[seq.ts:6](https://github.com/preludejs/parser/blob/main/src/seq.ts#L6)
+[seq.ts:6](https://github.com/preludejs/parser/blob/master/src/seq.ts#L6)

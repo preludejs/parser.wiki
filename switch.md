@@ -34,4 +34,4 @@ function switch<T>(__namedParameters): t<Parsed<T[keyof T]>>
 
 #### Defined in
 
-[switch.ts:7](https://github.com/preludejs/parser/blob/main/src/switch.ts#L7)
+[switch.ts:7](https://github.com/preludejs/parser/blob/master/src/switch.ts#L7)

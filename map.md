@@ -36,4 +36,4 @@ function map<A, B>(parser, f): Parser<B>
 
 #### Defined in
 
-[map.ts:5](https://github.com/preludejs/parser/blob/main/src/map.ts#L5)
+[map.ts:5](https://github.com/preludejs/parser/blob/master/src/map.ts#L5)

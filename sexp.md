@@ -18,7 +18,7 @@ type Sexp: string | Sexp[];
 
 #### Defined in
 
-[sexp.ts:15](https://github.com/preludejs/parser/blob/main/src/sexp.ts#L15)
+[sexp.ts:15](https://github.com/preludejs/parser/blob/master/src/sexp.ts#L15)
 
 ***
 
@@ -30,7 +30,7 @@ type t: Sexp;
 
 #### Defined in
 
-[sexp.ts:18](https://github.com/preludejs/parser/blob/main/src/sexp.ts#L18)
+[sexp.ts:18](https://github.com/preludejs/parser/blob/master/src/sexp.ts#L18)
 
 ## Functions
 
@@ -52,7 +52,7 @@ function lparen(reader): t<"(">
 
 #### Defined in
 
-[sexp.ts:21](https://github.com/preludejs/parser/blob/main/src/sexp.ts#L21)
+[sexp.ts:21](https://github.com/preludejs/parser/blob/master/src/sexp.ts#L21)
 
 ***
 
@@ -74,7 +74,7 @@ function parser(input): Sexp
 
 #### Defined in
 
-[sexp.ts:37](https://github.com/preludejs/parser/blob/main/src/sexp.ts#L37)
+[sexp.ts:37](https://github.com/preludejs/parser/blob/master/src/sexp.ts#L37)
 
 ***
 
@@ -96,7 +96,7 @@ function rparen(reader): t<")">
 
 #### Defined in
 
-[sexp.ts:24](https://github.com/preludejs/parser/blob/main/src/sexp.ts#L24)
+[sexp.ts:24](https://github.com/preludejs/parser/blob/master/src/sexp.ts#L24)
 
 ***
 
@@ -118,7 +118,7 @@ function sexp(reader): t<Sexp>
 
 #### Defined in
 
-[sexp.ts:33](https://github.com/preludejs/parser/blob/main/src/sexp.ts#L33)
+[sexp.ts:33](https://github.com/preludejs/parser/blob/master/src/sexp.ts#L33)
 
 ***
 
@@ -140,7 +140,7 @@ function string(reader): t<string>
 
 #### Defined in
 
-[sexp.ts:30](https://github.com/preludejs/parser/blob/main/src/sexp.ts#L30)
+[sexp.ts:30](https://github.com/preludejs/parser/blob/master/src/sexp.ts#L30)
 
 ***
 
@@ -162,4 +162,4 @@ function unquoted(reader): t<string>
 
 #### Defined in
 
-[sexp.ts:27](https://github.com/preludejs/parser/blob/main/src/sexp.ts#L27)
+[sexp.ts:27](https://github.com/preludejs/parser/blob/master/src/sexp.ts#L27)

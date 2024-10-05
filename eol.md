@@ -28,4 +28,4 @@ function eol(reader): Fail | Ok<string>
 
 #### Defined in
 
-[eol.ts:5](https://github.com/preludejs/parser/blob/main/src/eol.ts#L5)
+[eol.ts:5](https://github.com/preludejs/parser/blob/master/src/eol.ts#L5)

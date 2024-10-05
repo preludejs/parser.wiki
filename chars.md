@@ -30,4 +30,4 @@ parser matching one of provided chars.
 
 #### Defined in
 
-[chars.ts:6](https://github.com/preludejs/parser/blob/main/src/chars.ts#L6)
+[chars.ts:6](https://github.com/preludejs/parser/blob/master/src/chars.ts#L6)

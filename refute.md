@@ -39,4 +39,4 @@ reason): t<A>
 
 #### Defined in
 
-[refute.ts:6](https://github.com/preludejs/parser/blob/main/src/refute.ts#L6)
+[refute.ts:6](https://github.com/preludejs/parser/blob/master/src/refute.ts#L6)

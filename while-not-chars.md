@@ -33,4 +33,4 @@ Parser must match at least `min` (default `0`) characters to succeed.
 
 #### Defined in
 
-[while-not-chars.ts:10](https://github.com/preludejs/parser/blob/main/src/while-not-chars.ts#L10)
+[while-not-chars.ts:10](https://github.com/preludejs/parser/blob/master/src/while-not-chars.ts#L10)

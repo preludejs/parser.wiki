@@ -18,7 +18,7 @@ type IntersectionOfUnion<T>: T extends unknown ? (_) => unknown : never extends 
 
 #### Defined in
 
-[parser.ts:34](https://github.com/preludejs/parser/blob/main/src/parser.ts#L34)
+[parser.ts:34](https://github.com/preludejs/parser/blob/master/src/parser.ts#L34)
 
 ***
 
@@ -36,7 +36,7 @@ type Liftable<T>: string | RegExp | Parser<T>;
 
 #### Defined in
 
-[parser.ts:20](https://github.com/preludejs/parser/blob/main/src/parser.ts#L20)
+[parser.ts:20](https://github.com/preludejs/parser/blob/master/src/parser.ts#L20)
 
 ***
 
@@ -54,7 +54,7 @@ type Lifted<T>: T extends string ? Parser<T> : T extends RegExp ? Parser<string>
 
 #### Defined in
 
-[parser.ts:25](https://github.com/preludejs/parser/blob/main/src/parser.ts#L25)
+[parser.ts:25](https://github.com/preludejs/parser/blob/master/src/parser.ts#L25)
 
 ***
 
@@ -72,7 +72,7 @@ type Parsed<T>: T extends Parser<infer R> ? R : T extends string ? T : T extends
 
 #### Defined in
 
-[parser.ts:11](https://github.com/preludejs/parser/blob/main/src/parser.ts#L11)
+[parser.ts:11](https://github.com/preludejs/parser/blob/master/src/parser.ts#L11)
 
 ***
 
@@ -100,7 +100,7 @@ type Parser<T>: (reader) => t<T>;
 
 #### Defined in
 
-[parser.ts:4](https://github.com/preludejs/parser/blob/main/src/parser.ts#L4)
+[parser.ts:4](https://github.com/preludejs/parser/blob/master/src/parser.ts#L4)
 
 ***
 
@@ -118,7 +118,7 @@ type t<T>: Parser<T>;
 
 #### Defined in
 
-[parser.ts:8](https://github.com/preludejs/parser/blob/main/src/parser.ts#L8)
+[parser.ts:8](https://github.com/preludejs/parser/blob/master/src/parser.ts#L8)
 
 ## Functions
 
@@ -145,7 +145,7 @@ function highlight(
 
 #### Defined in
 
-[parser.ts:55](https://github.com/preludejs/parser/blob/main/src/parser.ts#L55)
+[parser.ts:55](https://github.com/preludejs/parser/blob/master/src/parser.ts#L55)
 
 ***
 
@@ -176,12 +176,12 @@ function lineColumn(input, offset): {
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| `column` | `number` | [parser.ts:51](https://github.com/preludejs/parser/blob/main/src/parser.ts#L51) |
-| `line` | `number` | [parser.ts:51](https://github.com/preludejs/parser/blob/main/src/parser.ts#L51) |
+| `column` | `number` | [parser.ts:51](https://github.com/preludejs/parser/blob/master/src/parser.ts#L51) |
+| `line` | `number` | [parser.ts:51](https://github.com/preludejs/parser/blob/master/src/parser.ts#L51) |
 
 #### Defined in
 
-[parser.ts:40](https://github.com/preludejs/parser/blob/main/src/parser.ts#L40)
+[parser.ts:40](https://github.com/preludejs/parser/blob/master/src/parser.ts#L40)
 
 ***
 
@@ -210,7 +210,7 @@ function parse<A>(parser_, input): A
 
 #### Defined in
 
-[parser.ts:75](https://github.com/preludejs/parser/blob/main/src/parser.ts#L75)
+[parser.ts:75](https://github.com/preludejs/parser/blob/master/src/parser.ts#L75)
 
 ***
 
@@ -254,4 +254,4 @@ If parser fails or input is not fully exhausted.
 
 #### Defined in
 
-[parser.ts:91](https://github.com/preludejs/parser/blob/main/src/parser.ts#L91)
+[parser.ts:91](https://github.com/preludejs/parser/blob/master/src/parser.ts#L91)

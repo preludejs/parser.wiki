@@ -38,4 +38,4 @@ parser matching either `a` or `b`.
 
 #### Defined in
 
-[either.ts:6](https://github.com/preludejs/parser/blob/main/src/either.ts#L6)
+[either.ts:6](https://github.com/preludejs/parser/blob/master/src/either.ts#L6)

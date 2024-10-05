@@ -39,4 +39,4 @@ parser consuming input matching provided regular expression.
 
 #### Defined in
 
-[regexp.ts:12](https://github.com/preludejs/parser/blob/main/src/regexp.ts#L12)
+[regexp.ts:12](https://github.com/preludejs/parser/blob/master/src/regexp.ts#L12)

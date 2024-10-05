@@ -23,7 +23,7 @@ function enter(reader, parser): boolean
 
 #### Defined in
 
-[reentry.ts:7](https://github.com/preludejs/parser/blob/main/src/reentry.ts#L7)
+[reentry.ts:7](https://github.com/preludejs/parser/blob/master/src/reentry.ts#L7)
 
 ***
 
@@ -50,7 +50,7 @@ function guard(
 
 #### Defined in
 
-[reentry.ts:25](https://github.com/preludejs/parser/blob/main/src/reentry.ts#L25)
+[reentry.ts:25](https://github.com/preludejs/parser/blob/master/src/reentry.ts#L25)
 
 ***
 
@@ -73,4 +73,4 @@ function leave(reader, parser): boolean
 
 #### Defined in
 
-[reentry.ts:21](https://github.com/preludejs/parser/blob/main/src/reentry.ts#L21)
+[reentry.ts:21](https://github.com/preludejs/parser/blob/master/src/reentry.ts#L21)

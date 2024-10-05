@@ -46,4 +46,4 @@ parser with left (default [ws0](../wiki/ws0#ws0)) trim parser.
 
 #### Defined in
 
-[ltrim.ts:7](https://github.com/preludejs/parser/blob/main/src/ltrim.ts#L7)
+[ltrim.ts:7](https://github.com/preludejs/parser/blob/master/src/ltrim.ts#L7)

@@ -30,4 +30,4 @@ parser succeeding on the first matched literal.
 
 #### Defined in
 
-[first-literal.ts:6](https://github.com/preludejs/parser/blob/main/src/first-literal.ts#L6)
+[first-literal.ts:6](https://github.com/preludejs/parser/blob/master/src/first-literal.ts#L6)

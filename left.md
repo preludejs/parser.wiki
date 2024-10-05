@@ -35,4 +35,4 @@ function left<T>(a, b): t<Parsed<T>>
 
 #### Defined in
 
-[left.ts:6](https://github.com/preludejs/parser/blob/main/src/left.ts#L6)
+[left.ts:6](https://github.com/preludejs/parser/blob/master/src/left.ts#L6)

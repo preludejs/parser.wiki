@@ -36,4 +36,4 @@ Memoizes parser, can be used for mutually recursive parsers.
 
 #### Defined in
 
-[lazy.ts:4](https://github.com/preludejs/parser/blob/main/src/lazy.ts#L4)
+[lazy.ts:4](https://github.com/preludejs/parser/blob/master/src/lazy.ts#L4)

@@ -55,4 +55,4 @@ Validates result with provided predicate.
 
 #### Defined in
 
-[predicate.ts:6](https://github.com/preludejs/parser/blob/main/src/predicate.ts#L6)
+[predicate.ts:6](https://github.com/preludejs/parser/blob/master/src/predicate.ts#L6)

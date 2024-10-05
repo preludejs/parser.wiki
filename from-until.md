@@ -46,10 +46,10 @@ Parses input from `a` (head) until `b` (tail) returning inner string followed by
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| `head` | [`Parsed`](../wiki/parser#parsedt)\<`A`\> | [from-until.ts:8](https://github.com/preludejs/parser/blob/main/src/from-until.ts#L8) |
-| `inner` | `string` | [from-until.ts:8](https://github.com/preludejs/parser/blob/main/src/from-until.ts#L8) |
-| `tail` | [`Parsed`](../wiki/parser#parsedt)\<`B`\> | [from-until.ts:8](https://github.com/preludejs/parser/blob/main/src/from-until.ts#L8) |
+| `head` | [`Parsed`](../wiki/parser#parsedt)\<`A`\> | [from-until.ts:8](https://github.com/preludejs/parser/blob/master/src/from-until.ts#L8) |
+| `inner` | `string` | [from-until.ts:8](https://github.com/preludejs/parser/blob/master/src/from-until.ts#L8) |
+| `tail` | [`Parsed`](../wiki/parser#parsedt)\<`B`\> | [from-until.ts:8](https://github.com/preludejs/parser/blob/master/src/from-until.ts#L8) |
 
 #### Defined in
 
-[from-until.ts:8](https://github.com/preludejs/parser/blob/main/src/from-until.ts#L8)
+[from-until.ts:8](https://github.com/preludejs/parser/blob/master/src/from-until.ts#L8)

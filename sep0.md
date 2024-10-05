@@ -42,4 +42,4 @@ Potentially non-advancing parser.
 
 #### Defined in
 
-[sep0.ts:14](https://github.com/preludejs/parser/blob/main/src/sep0.ts#L14)
+[sep0.ts:14](https://github.com/preludejs/parser/blob/master/src/sep0.ts#L14)

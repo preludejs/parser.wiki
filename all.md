@@ -48,4 +48,4 @@ Always consumes reader until end.
 
 #### Defined in
 
-[all.ts:11](https://github.com/preludejs/parser/blob/main/src/all.ts#L11)
+[all.ts:11](https://github.com/preludejs/parser/blob/master/src/all.ts#L11)

@@ -34,4 +34,4 @@ function maybe<A>(parser): Parser<undefined | Parsed<Lifted<A>>>
 
 #### Defined in
 
-[maybe.ts:5](https://github.com/preludejs/parser/blob/main/src/maybe.ts#L5)
+[maybe.ts:5](https://github.com/preludejs/parser/blob/master/src/maybe.ts#L5)

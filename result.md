@@ -20,13 +20,13 @@ Parsing failure with a reason.
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| `reader` | [`t`](../wiki/reader#t) | [result.ts:12](https://github.com/preludejs/parser/blob/main/src/result.ts#L12) |
-| `reason` | `string` | [result.ts:14](https://github.com/preludejs/parser/blob/main/src/result.ts#L14) |
-| `value`? | `undefined` | [result.ts:13](https://github.com/preludejs/parser/blob/main/src/result.ts#L13) |
+| `reader` | [`t`](../wiki/reader#t) | [result.ts:12](https://github.com/preludejs/parser/blob/master/src/result.ts#L12) |
+| `reason` | `string` | [result.ts:14](https://github.com/preludejs/parser/blob/master/src/result.ts#L14) |
+| `value`? | `undefined` | [result.ts:13](https://github.com/preludejs/parser/blob/master/src/result.ts#L13) |
 
 #### Defined in
 
-[result.ts:11](https://github.com/preludejs/parser/blob/main/src/result.ts#L11)
+[result.ts:11](https://github.com/preludejs/parser/blob/master/src/result.ts#L11)
 
 ***
 
@@ -52,13 +52,13 @@ Successful parsing result.
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| `reader` | [`t`](../wiki/reader#t) | [result.ts:5](https://github.com/preludejs/parser/blob/main/src/result.ts#L5) |
-| `reason`? | `undefined` | [result.ts:7](https://github.com/preludejs/parser/blob/main/src/result.ts#L7) |
-| `value` | `T` | [result.ts:6](https://github.com/preludejs/parser/blob/main/src/result.ts#L6) |
+| `reader` | [`t`](../wiki/reader#t) | [result.ts:5](https://github.com/preludejs/parser/blob/master/src/result.ts#L5) |
+| `reason`? | `undefined` | [result.ts:7](https://github.com/preludejs/parser/blob/master/src/result.ts#L7) |
+| `value` | `T` | [result.ts:6](https://github.com/preludejs/parser/blob/master/src/result.ts#L6) |
 
 #### Defined in
 
-[result.ts:4](https://github.com/preludejs/parser/blob/main/src/result.ts#L4)
+[result.ts:4](https://github.com/preludejs/parser/blob/master/src/result.ts#L4)
 
 ***
 
@@ -78,7 +78,7 @@ Parser result of some type (default `unknown`).
 
 #### Defined in
 
-[result.ts:18](https://github.com/preludejs/parser/blob/main/src/result.ts#L18)
+[result.ts:18](https://github.com/preludejs/parser/blob/master/src/result.ts#L18)
 
 ***
 
@@ -98,7 +98,7 @@ Parser result of some type (default `unknown`).
 
 #### Defined in
 
-[result.ts:23](https://github.com/preludejs/parser/blob/main/src/result.ts#L23)
+[result.ts:23](https://github.com/preludejs/parser/blob/master/src/result.ts#L23)
 
 ## Functions
 
@@ -123,7 +123,7 @@ consumes `length` number of characters from input, returning it as result value.
 
 #### Defined in
 
-[result.ts:40](https://github.com/preludejs/parser/blob/main/src/result.ts#L40)
+[result.ts:40](https://github.com/preludejs/parser/blob/master/src/result.ts#L40)
 
 ***
 
@@ -148,7 +148,7 @@ failure result.
 
 #### Defined in
 
-[result.ts:45](https://github.com/preludejs/parser/blob/main/src/result.ts#L45)
+[result.ts:45](https://github.com/preludejs/parser/blob/master/src/result.ts#L45)
 
 ***
 
@@ -172,7 +172,7 @@ function failed(result): result is Fail
 
 #### Defined in
 
-[result.ts:35](https://github.com/preludejs/parser/blob/main/src/result.ts#L35)
+[result.ts:35](https://github.com/preludejs/parser/blob/master/src/result.ts#L35)
 
 ***
 
@@ -207,4 +207,4 @@ parsed result with provided value and optional reader advance.
 
 #### Defined in
 
-[result.ts:28](https://github.com/preludejs/parser/blob/main/src/result.ts#L28)
+[result.ts:28](https://github.com/preludejs/parser/blob/master/src/result.ts#L28)

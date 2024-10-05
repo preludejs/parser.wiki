@@ -30,4 +30,4 @@ parser that matches end of input.
 
 #### Defined in
 
-[end.ts:5](https://github.com/preludejs/parser/blob/main/src/end.ts#L5)
+[end.ts:5](https://github.com/preludejs/parser/blob/master/src/end.ts#L5)

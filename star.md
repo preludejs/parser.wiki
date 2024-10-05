@@ -37,4 +37,4 @@ parser matching at least `min` (default 0) times `a` parser.
 
 #### Defined in
 
-[star.ts:6](https://github.com/preludejs/parser/blob/main/src/star.ts#L6)
+[star.ts:6](https://github.com/preludejs/parser/blob/master/src/star.ts#L6)

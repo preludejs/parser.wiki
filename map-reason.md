@@ -35,4 +35,4 @@ function mapReason<A>(parser, f): t<A>
 
 #### Defined in
 
-[map-reason.ts:5](https://github.com/preludejs/parser/blob/main/src/map-reason.ts#L5)
+[map-reason.ts:5](https://github.com/preludejs/parser/blob/master/src/map-reason.ts#L5)

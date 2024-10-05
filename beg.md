@@ -30,4 +30,4 @@ parser matching beginning of the input.
 
 #### Defined in
 
-[beg.ts:5](https://github.com/preludejs/parser/blob/main/src/beg.ts#L5)
+[beg.ts:5](https://github.com/preludejs/parser/blob/master/src/beg.ts#L5)

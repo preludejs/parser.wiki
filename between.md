@@ -31,4 +31,4 @@ parser matching string between `start` and `end` literals.
 
 #### Defined in
 
-[between.ts:7](https://github.com/preludejs/parser/blob/main/src/between.ts#L7)
+[between.ts:7](https://github.com/preludejs/parser/blob/master/src/between.ts#L7)

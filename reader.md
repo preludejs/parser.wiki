@@ -17,12 +17,12 @@ type Reader: {
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| `input` | `string` | [reader.ts:2](https://github.com/preludejs/parser/blob/main/src/reader.ts#L2) |
-| `offset` | `number` | [reader.ts:3](https://github.com/preludejs/parser/blob/main/src/reader.ts#L3) |
+| `input` | `string` | [reader.ts:2](https://github.com/preludejs/parser/blob/master/src/reader.ts#L2) |
+| `offset` | `number` | [reader.ts:3](https://github.com/preludejs/parser/blob/master/src/reader.ts#L3) |
 
 #### Defined in
 
-[reader.ts:1](https://github.com/preludejs/parser/blob/main/src/reader.ts#L1)
+[reader.ts:1](https://github.com/preludejs/parser/blob/master/src/reader.ts#L1)
 
 ***
 
@@ -34,7 +34,7 @@ type t: Reader;
 
 #### Defined in
 
-[reader.ts:6](https://github.com/preludejs/parser/blob/main/src/reader.ts#L6)
+[reader.ts:6](https://github.com/preludejs/parser/blob/master/src/reader.ts#L6)
 
 ## Functions
 
@@ -57,7 +57,7 @@ function advanced(reader, advance): Reader
 
 #### Defined in
 
-[reader.ts:22](https://github.com/preludejs/parser/blob/main/src/reader.ts#L22)
+[reader.ts:22](https://github.com/preludejs/parser/blob/master/src/reader.ts#L22)
 
 ***
 
@@ -81,7 +81,7 @@ function end(reader): boolean
 
 #### Defined in
 
-[reader.ts:58](https://github.com/preludejs/parser/blob/main/src/reader.ts#L58)
+[reader.ts:58](https://github.com/preludejs/parser/blob/master/src/reader.ts#L58)
 
 ***
 
@@ -105,7 +105,7 @@ length of remaining input.
 
 #### Defined in
 
-[reader.ts:49](https://github.com/preludejs/parser/blob/main/src/reader.ts#L49)
+[reader.ts:49](https://github.com/preludejs/parser/blob/master/src/reader.ts#L49)
 
 ***
 
@@ -137,12 +137,12 @@ cloned reader as mutable object.
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| `input` | `string` | [reader.ts:18](https://github.com/preludejs/parser/blob/main/src/reader.ts#L18) |
-| `offset` | `number` | [reader.ts:18](https://github.com/preludejs/parser/blob/main/src/reader.ts#L18) |
+| `input` | `string` | [reader.ts:18](https://github.com/preludejs/parser/blob/master/src/reader.ts#L18) |
+| `offset` | `number` | [reader.ts:18](https://github.com/preludejs/parser/blob/master/src/reader.ts#L18) |
 
 #### Defined in
 
-[reader.ts:18](https://github.com/preludejs/parser/blob/main/src/reader.ts#L18)
+[reader.ts:18](https://github.com/preludejs/parser/blob/master/src/reader.ts#L18)
 
 ***
 
@@ -167,7 +167,7 @@ reader from input string and optional offset (defaults to 0).
 
 #### Defined in
 
-[reader.ts:11](https://github.com/preludejs/parser/blob/main/src/reader.ts#L11)
+[reader.ts:11](https://github.com/preludejs/parser/blob/master/src/reader.ts#L11)
 
 ***
 
@@ -196,7 +196,7 @@ function offsetOf(
 
 #### Defined in
 
-[reader.ts:39](https://github.com/preludejs/parser/blob/main/src/reader.ts#L39)
+[reader.ts:39](https://github.com/preludejs/parser/blob/master/src/reader.ts#L39)
 
 ***
 
@@ -221,7 +221,7 @@ character at `offset` from current input position, `undefined` if out of bound.
 
 #### Defined in
 
-[reader.ts:29](https://github.com/preludejs/parser/blob/main/src/reader.ts#L29)
+[reader.ts:29](https://github.com/preludejs/parser/blob/master/src/reader.ts#L29)
 
 ***
 
@@ -245,7 +245,7 @@ rest of input.
 
 #### Defined in
 
-[reader.ts:44](https://github.com/preludejs/parser/blob/main/src/reader.ts#L44)
+[reader.ts:44](https://github.com/preludejs/parser/blob/master/src/reader.ts#L44)
 
 ***
 
@@ -272,7 +272,7 @@ function slice(
 
 #### Defined in
 
-[reader.ts:53](https://github.com/preludejs/parser/blob/main/src/reader.ts#L53)
+[reader.ts:53](https://github.com/preludejs/parser/blob/master/src/reader.ts#L53)
 
 ***
 
@@ -301,4 +301,4 @@ function startsWith(
 
 #### Defined in
 
-[reader.ts:34](https://github.com/preludejs/parser/blob/main/src/reader.ts#L34)
+[reader.ts:34](https://github.com/preludejs/parser/blob/master/src/reader.ts#L34)

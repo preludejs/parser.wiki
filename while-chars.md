@@ -31,4 +31,4 @@ Matches any char listed in `chars` at least `min` (default `0`) times.
 
 #### Defined in
 
-[while-chars.ts:6](https://github.com/preludejs/parser/blob/main/src/while-chars.ts#L6)
+[while-chars.ts:6](https://github.com/preludejs/parser/blob/master/src/while-chars.ts#L6)

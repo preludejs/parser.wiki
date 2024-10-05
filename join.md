@@ -31,4 +31,4 @@ Joins result array of optional strings into single string using separator (defau
 
 #### Defined in
 
-[join.ts:5](https://github.com/preludejs/parser/blob/main/src/join.ts#L5)
+[join.ts:5](https://github.com/preludejs/parser/blob/master/src/join.ts#L5)

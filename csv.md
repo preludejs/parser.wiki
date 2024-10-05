@@ -22,7 +22,7 @@ function comma(reader): t<",">
 
 #### Defined in
 
-[rfc4180/comma.ts:3](https://github.com/preludejs/parser/blob/main/src/rfc4180/comma.ts#L3)
+[rfc4180/comma.ts:3](https://github.com/preludejs/parser/blob/master/src/rfc4180/comma.ts#L3)
 
 ***
 
@@ -44,7 +44,7 @@ function cr(reader): t<"\r">
 
 #### Defined in
 
-[rfc4180/cr.ts:3](https://github.com/preludejs/parser/blob/main/src/rfc4180/cr.ts#L3)
+[rfc4180/cr.ts:3](https://github.com/preludejs/parser/blob/master/src/rfc4180/cr.ts#L3)
 
 ***
 
@@ -66,7 +66,7 @@ function dquote(reader): t<"\"">
 
 #### Defined in
 
-[rfc4180/dquote.ts:3](https://github.com/preludejs/parser/blob/main/src/rfc4180/dquote.ts#L3)
+[rfc4180/dquote.ts:3](https://github.com/preludejs/parser/blob/master/src/rfc4180/dquote.ts#L3)
 
 ***
 
@@ -88,7 +88,7 @@ function dquote2(reader): t<"\"\"">
 
 #### Defined in
 
-[rfc4180/dquote2.ts:3](https://github.com/preludejs/parser/blob/main/src/rfc4180/dquote2.ts#L3)
+[rfc4180/dquote2.ts:3](https://github.com/preludejs/parser/blob/master/src/rfc4180/dquote2.ts#L3)
 
 ***
 
@@ -110,7 +110,7 @@ function escaped(reader): t<string>
 
 #### Defined in
 
-[rfc4180/escaped.ts:4](https://github.com/preludejs/parser/blob/main/src/rfc4180/escaped.ts#L4)
+[rfc4180/escaped.ts:4](https://github.com/preludejs/parser/blob/master/src/rfc4180/escaped.ts#L4)
 
 ***
 
@@ -132,7 +132,7 @@ function field(reader): t<string>
 
 #### Defined in
 
-[rfc4180/field.ts:5](https://github.com/preludejs/parser/blob/main/src/rfc4180/field.ts#L5)
+[rfc4180/field.ts:5](https://github.com/preludejs/parser/blob/master/src/rfc4180/field.ts#L5)
 
 ***
 
@@ -154,7 +154,7 @@ function file(reader): t<string[][]>
 
 #### Defined in
 
-[rfc4180/file.ts:5](https://github.com/preludejs/parser/blob/main/src/rfc4180/file.ts#L5)
+[rfc4180/file.ts:5](https://github.com/preludejs/parser/blob/master/src/rfc4180/file.ts#L5)
 
 ***
 
@@ -176,7 +176,7 @@ function lf(reader): t<"\n">
 
 #### Defined in
 
-[rfc4180/lf.ts:3](https://github.com/preludejs/parser/blob/main/src/rfc4180/lf.ts#L3)
+[rfc4180/lf.ts:3](https://github.com/preludejs/parser/blob/master/src/rfc4180/lf.ts#L3)
 
 ***
 
@@ -198,7 +198,7 @@ function nl(reader): t<"\n" | "\r\n">
 
 #### Defined in
 
-[rfc4180/nl.ts:3](https://github.com/preludejs/parser/blob/main/src/rfc4180/nl.ts#L3)
+[rfc4180/nl.ts:3](https://github.com/preludejs/parser/blob/master/src/rfc4180/nl.ts#L3)
 
 ***
 
@@ -220,7 +220,7 @@ function nonEscaped(reader): t<string>
 
 #### Defined in
 
-[rfc4180/non-excaped.ts:5](https://github.com/preludejs/parser/blob/main/src/rfc4180/non-excaped.ts#L5)
+[rfc4180/non-excaped.ts:5](https://github.com/preludejs/parser/blob/master/src/rfc4180/non-excaped.ts#L5)
 
 ***
 
@@ -242,7 +242,7 @@ function parse(input): string[][]
 
 #### Defined in
 
-[rfc4180/parse.ts:5](https://github.com/preludejs/parser/blob/main/src/rfc4180/parse.ts#L5)
+[rfc4180/parse.ts:5](https://github.com/preludejs/parser/blob/master/src/rfc4180/parse.ts#L5)
 
 ***
 
@@ -264,7 +264,7 @@ function record(reader): t<string[]>
 
 #### Defined in
 
-[rfc4180/record.ts:5](https://github.com/preludejs/parser/blob/main/src/rfc4180/record.ts#L5)
+[rfc4180/record.ts:5](https://github.com/preludejs/parser/blob/master/src/rfc4180/record.ts#L5)
 
 ***
 
@@ -286,4 +286,4 @@ function textdata(reader): t<string>
 
 #### Defined in
 
-[rfc4180/textdata.ts:3](https://github.com/preludejs/parser/blob/main/src/rfc4180/textdata.ts#L3)
+[rfc4180/textdata.ts:3](https://github.com/preludejs/parser/blob/master/src/rfc4180/textdata.ts#L3)

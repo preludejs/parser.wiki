@@ -36,4 +36,4 @@ function rescue<A, B>(parser, f): t<A | B>
 
 #### Defined in
 
-[rescue.ts:5](https://github.com/preludejs/parser/blob/main/src/rescue.ts#L5)
+[rescue.ts:5](https://github.com/preludejs/parser/blob/master/src/rescue.ts#L5)

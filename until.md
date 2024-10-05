@@ -42,9 +42,9 @@ parser that consumes reader until tail-parser succeeds.
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| `head` | `string` | [until.ts:8](https://github.com/preludejs/parser/blob/main/src/until.ts#L8) |
-| `tail` | [`Parsed`](../wiki/parser#parsedt)\<`T`\> | [until.ts:8](https://github.com/preludejs/parser/blob/main/src/until.ts#L8) |
+| `head` | `string` | [until.ts:8](https://github.com/preludejs/parser/blob/master/src/until.ts#L8) |
+| `tail` | [`Parsed`](../wiki/parser#parsedt)\<`T`\> | [until.ts:8](https://github.com/preludejs/parser/blob/master/src/until.ts#L8) |
 
 #### Defined in
 
-[until.ts:8](https://github.com/preludejs/parser/blob/main/src/until.ts#L8)
+[until.ts:8](https://github.com/preludejs/parser/blob/master/src/until.ts#L8)

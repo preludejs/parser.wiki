@@ -36,4 +36,4 @@ function maybeMap<A, B>(parser, f): t<B>
 
 #### Defined in
 
-[maybe-map.ts:5](https://github.com/preludejs/parser/blob/main/src/maybe-map.ts#L5)
+[maybe-map.ts:5](https://github.com/preludejs/parser/blob/master/src/maybe-map.ts#L5)

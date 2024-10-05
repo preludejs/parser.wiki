@@ -41,4 +41,4 @@ Tries to next match for provided parser.
 
 #### Defined in
 
-[next.ts:11](https://github.com/preludejs/parser/blob/main/src/next.ts#L11)
+[next.ts:11](https://github.com/preludejs/parser/blob/master/src/next.ts#L11)

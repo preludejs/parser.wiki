@@ -35,4 +35,4 @@ function mapFailure<A>(parser, f): t<A>
 
 #### Defined in
 
-[map-failure.ts:5](https://github.com/preludejs/parser/blob/main/src/map-failure.ts#L5)
+[map-failure.ts:5](https://github.com/preludejs/parser/blob/master/src/map-failure.ts#L5)

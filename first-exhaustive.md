@@ -42,4 +42,4 @@ function firstExhaustive<Parsers>(...parsers): Parser<Parsed<Parsers[number]>>
 
 #### Defined in
 
-[first-exhaustive.ts:7](https://github.com/preludejs/parser/blob/main/src/first-exhaustive.ts#L7)
+[first-exhaustive.ts:7](https://github.com/preludejs/parser/blob/master/src/first-exhaustive.ts#L7)

@@ -36,4 +36,4 @@ function pair<A, B>(a, b): t<[Parsed<A>, Parsed<B>]>
 
 #### Defined in
 
-[pair.ts:5](https://github.com/preludejs/parser/blob/main/src/pair.ts#L5)
+[pair.ts:5](https://github.com/preludejs/parser/blob/master/src/pair.ts#L5)

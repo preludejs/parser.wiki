@@ -28,4 +28,4 @@ function line(reader): Fail | Ok<string>
 
 #### Defined in
 
-[line.ts:5](https://github.com/preludejs/parser/blob/main/src/line.ts#L5)
+[line.ts:5](https://github.com/preludejs/parser/blob/master/src/line.ts#L5)

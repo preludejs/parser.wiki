@@ -44,4 +44,4 @@ longestReentrant for variant that can match recursive parsers.
 
 #### Defined in
 
-[longest.ts:8](https://github.com/preludejs/parser/blob/main/src/longest.ts#L8)
+[longest.ts:8](https://github.com/preludejs/parser/blob/master/src/longest.ts#L8)

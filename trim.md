@@ -47,4 +47,4 @@ parser with left (default [ws0](../wiki/ws0#ws0)) and right (default `left`) tri
 
 #### Defined in
 
-[trim.ts:7](https://github.com/preludejs/parser/blob/main/src/trim.ts#L7)
+[trim.ts:7](https://github.com/preludejs/parser/blob/master/src/trim.ts#L7)

@@ -28,4 +28,4 @@ function ws1(reader): t<string>
 
 #### Defined in
 
-[ws1.ts:3](https://github.com/preludejs/parser/blob/main/src/ws1.ts#L3)
+[ws1.ts:3](https://github.com/preludejs/parser/blob/master/src/ws1.ts#L3)
